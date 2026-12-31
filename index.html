@@ -180,8 +180,8 @@
         </ol>
         <p class="toc-section"><a href="#populating-contents">📦 Populating the Collection Contents</a></p>
         <ol class="toc-list">
-            <li><a href="#external-items">💫 External Items (Add Existing or Create New)</a></li>
-            <li><a href="#external-item-fields">✏️ Editable Fields in External Items</a></li>
+            <li><a href="#external-items">💫 Collection Contents (Add Existing or Create New)</a></li>
+            <li><a href="#external-item-fields">✏️ Editable Fields in Collection Contents</a></li>
             <li><a href="#file-attachments">📎 File Attachments (PDFs and EPUBs)</a></li>
             <li><a href="#saving-collection">💾 Saving Your Collection</a></li>
         </ol>
@@ -237,10 +237,10 @@
         <li>Click <strong>Sign in</strong>.</li>
     </ol>
     <hr>
-    <h2><span class="emoji">3️⃣</span> <span class="emoji">📚</span> Step 3: Creating and Editing Collections</h2>
+    <h2 id="step-3-collections"><span class="emoji">3️⃣</span> <span class="emoji">📚</span> Step 3: Creating and Editing Collections</h2>
     <ol>
         <li>Once you are logged in, you will see the Directus <strong>admin dashboard</strong>.</li>
-        <li>Click on the <strong>+</strong> button in the top right corner or the <strong>Create Item</strong> button to
+        <li>Click on the <strong>CREATE</strong> button in the top right corner or the <strong>Create Item</strong> button to
             create your first Collection.</li>
     </ol>
     <p class="center"><img src="imgs/3-directus-dashboard.png" alt="Directus Dashboard" width="700"></p>
@@ -264,17 +264,18 @@
         <tbody>
             <tr>
                 <td><strong>Status</strong></td>
-                <td>💡<em>Determines if the Collection is live on the website</em>The status of the Collection. Set to
-                    <strong>"Published"</strong> to make the Collection live on the website or <strong>"Draft"</strong>
-                    to keep it hidden.
+                <td>💡<em>Determines if the Collection is live on the website</em> Leave this on
+                    <strong>Draft</strong> while you work. Set it to <strong>Published</strong> and save to make the
+                    Collection live. <strong>Preview</strong> is for internal development by the admin only. Do not
+                    use it. It will not deploy the website.
                 </td>
             </tr>
             <tr>
                 <td><strong>Title</strong></td>
                 <td>The title of the Collection - appears as the main header text. The URL of the Collection page on the
-                    website will also be derived from the title: for example a Collection called "High-speed Rail
-                    Network" will be
-                    available at "https://<website>/collections/high-speed-rail-network/".</td>
+                    website is derived from the title: for example a Collection called "High-speed Rail
+                    Network" will be available at "https://&lt;website&gt;/collections/high-speed-rail-network/".
+                    Changing the title of a Collection that is already published also changes that URL.</td>
             </tr>
             <tr>
                 <td><strong>Hero Image</strong></td>
@@ -288,16 +289,16 @@
             </tr>
             <tr>
                 <td><strong>Description</strong></td>
-                <td>A longer rich text description (must be between 750 - 900 characters) that serves as the main
-                    explanation of the Collection: what it's about, why it's important, what to expect, etc.</td>
+                <td>A longer rich text description (must be between 750 and 1,000 visible characters) that serves as the
+                    main explanation of the Collection: what it's about, why it's important, what to expect, etc.</td>
             </tr>
             <tr>
                 <td><strong>Topics</strong></td>
                 <td>Topics the Collection is about. At least one must be set (e.g., Geopolitics, Economics, Agriculture,
-                    Philosophy)</td>
+                    Philosophy). Use <strong>Add Existing</strong> to pick from the topic list.</td>
             </tr>
             <tr>
-                <td><strong>External Items</strong></td>
+                <td><strong>Collection Contents</strong></td>
                 <td><span class="emoji">‼️</span> <strong>The main contents of the Collection</strong> &mdash; articles,
                     podcasts, videos, books, reports, documentaries. You can either <strong>"Add Existing"</strong>
                     items from the searchable database or <strong>"Create New"</strong> items from scratch.
@@ -307,37 +308,37 @@
         </tbody>
     </table>
     <h1 id="populating-contents"><span class="emoji">📦</span> Populating the Collection Contents</h1>
-    <p>Collection contents are made up of <strong>External Items</strong> — the articles, podcasts, videos, books,
+    <p>Collection contents are made up of <strong>Collection Contents</strong> — the articles, podcasts, videos, books,
         reports, and documentaries that appear on a Collection page. You can either <strong>Add Existing</strong> items
         from the searchable database, or <strong>Create New</strong> items from scratch.</p>
-    <h2 id="external-items"><span class="emoji">💫</span> External Items (Add Existing or Create New)</h2>
+    <h2 id="external-items"><span class="emoji">💫</span> Collection Contents (Add Existing or Create New)</h2>
     <p>There are two ways to add items to a Collection:</p>
     <h3><span class="emoji">➕</span> Add Existing (from the database)</h3>
-    <p>Search the 15,000+ items already in the database and attach them to the Collection without recreating them.</p>
+    <p>Search the 28,000+ items already in the database and attach them to the Collection without recreating them.</p>
     <p>To add an existing external item click:</p>
-    <p><strong>Add Existing -&gt; External Items</strong></p>
+    <p><strong>Add Existing</strong></p>
     <p class="center"><img src="imgs/6-add-external-item.png" alt="Add External Item" width="900"></p>
-    <p>Then you can search through the existing database of 15,000+ saved items:</p>
-    <p class="center"><img src="imgs/7-search-external-item.png" alt="Search External Items" width="900"></p>
+    <p>Then you can search through the existing database of 28,000+ saved items:</p>
+    <p class="center"><img src="imgs/7-search-external-item.png" alt="Search Collection Contents" width="900"></p>
     <ol>
         <li>You can filter the results by a <strong>general search</strong> (searches all fields) or more
             specific&nbsp;<strong>Filters: Title, Summary, etc.</strong></li>
         <li>When you have found an item you want to add, select the checkbox on the left. You may pick any numbers of
             items.&nbsp;</li>
-        <li>Then click the checkmark button at the top right to add them to the Collection.</li>
+        <li>Then click <strong>Save</strong> at the top right to add them to the Collection.</li>
     </ol>
-    <p class="center"><img src="imgs/8-search-and-select.png" alt="Search And Select External Items" width="900"></p>
+    <p class="center"><img src="imgs/8-search-and-select.png" alt="Search And Select Collection Contents" width="900"></p>
     <h3><span class="emoji">🆕</span> Create New (from scratch)</h3>
     <p><em>You can also create a brand-new item directly inside the Collection.</em> This is useful when you have
         found a book, report, documentary, or article that is not yet in the database. You can create
         <strong>Books 📙, Reports, Documentaries 🎬, Articles, Podcasts</strong> and <strong>Videos</strong> (there is
         no "Other" type). You must fill in all required fields including adding a single image, and then hit save.
     </p>
-    <p>Click <strong>Create New -&gt; External Items</strong> inside the Collection's External Items section, fill in
+    <p>Click <strong>Create New</strong> inside the Collection's Collection Contents section, fill in
         the fields below, and save.</p>
-    <p>Created items are automatically linked to the "Resources Not Added" resource, so they appear in the Collection
-        and in search results.</p>
-    <h2 id="external-item-fields"><span class="emoji">✏️</span> Editable Fields in External Items</h2>
+    <p>You can edit the main fields on items you created. For items that were already in the database, you can edit the
+        <strong>Summary</strong>. Other fields on those existing items stay as they are.</p>
+    <h2 id="external-item-fields"><span class="emoji">✏️</span> Editable Fields in Collection Contents</h2>
     <blockquote>
         <p><span class="emoji">💡</span> <strong>Fields marked required must be filled in before you can save.</strong>
             Optional fields can be left blank. The system validates your entry and shows a clear error message if any
@@ -354,7 +355,7 @@
             <tr>
                 <td><strong>Status</strong></td>
                 <td>Set to <strong>Published</strong> for the item to appear on the live Collection page, or
-                    <strong>Draft</strong> to hide it.
+                    <strong>Draft</strong> to hide it. <strong>Archived</strong> also hides the item.
                 </td>
             </tr>
             <tr>
@@ -373,16 +374,18 @@
                 <td>Short plain-text description shown on the card. Required.</td>
             </tr>
             <tr>
-                <td><strong>URL</strong></td>
+                <td><strong>Link (URL)</strong></td>
                 <td>The link to the item on the web (article, video page, publisher page, etc.). Clicking the card opens
-                    this URL. <strong>Required for all types except Books and Reports</strong>, where you may instead
-                    upload a file Attachment. <strong>Books and Reports</strong> may have <strong>both</strong> a URL
-                    and an Attachment.
+                    this URL. Use a full address starting with <code>https://</code> or <code>http://</code>.
+                    <strong>Required for all types except Books and Reports</strong>, where you may instead upload a
+                    file or add a download link. <strong>Books and Reports</strong> may have <strong>both</strong> a
+                    URL and a file attachment. If the link is already in the database, use <strong>Add Existing</strong>
+                    instead of creating a duplicate.
                 </td>
             </tr>
             <tr>
-                <td><strong>Attachment</strong></td>
-                <td><span class="emoji">📎</span> — Upload a <strong>PDF or EPUB</strong> file (max 10MB). Clicking
+                <td><strong>File attachment</strong></td>
+                <td><span class="emoji">📎</span> — Upload a <strong>PDF or EPUB</strong> file (max 25 MB). Clicking
                     the card downloads the file instead of following a URL.
                     <br><br>
                     <span class="emoji">📚</span> <strong>EPUB files</strong> are only allowed for items of type
@@ -393,18 +396,37 @@
                     <br><br>
                     <span class="emoji">💡</span> <strong>Rule:</strong> only <strong>Books</strong> and
                     <strong>Reports</strong> can have file attachments. For all other types, an attachment is forbidden
-                    and a URL is required.
+                    and a URL is required. Set the file when you create the item.
                     <br><br>
                     When an item has an attachment, a <span class="emoji">💾</span> download badge appears on the card
                     and the tooltip shows a download icon instead of an external link icon.
                 </td>
             </tr>
             <tr>
-                <td><strong>Image (or Image URL)</strong></td>
-                <td><span class="emoji">🖼️</span> <strong>Exactly one is required</strong> for every item: either an
-                    uploaded <strong>Image</strong> file OR an <strong>Image URL (og_image)</strong>, but never both and
-                    never neither. The system will reject a save that has neither or both.
+                <td><strong>Book Download URL</strong></td>
+                <td><em>Optional.</em> A direct download link for a <strong>Book</strong> or <strong>Report</strong>.
+                    The link must end in <code>.pdf</code> or <code>.epub</code>, or be a Google Drive download link.
+                    Use this <strong>or</strong> a file attachment, not both. A regular publisher page still goes in
+                    <strong>Link (URL)</strong>.
                 </td>
+            </tr>
+            <tr>
+                <td><strong>Image file</strong> or <strong>Image URL</strong></td>
+                <td><span class="emoji">🖼️</span> <strong>Exactly one is required</strong> for every item: either an
+                    uploaded <strong>Image file</strong> OR an <strong>Image URL</strong>, but never both and never
+                    neither. The image URL must start with <code>https://</code>. The system will reject a save that
+                    has neither, both, or an <code>http://</code> image URL.
+                </td>
+            </tr>
+            <tr>
+                <td><strong>Is Compilation</strong></td>
+                <td><em>Optional. Books only.</em> Leave this off unless you were asked to mark the book as a
+                    compilation.
+                </td>
+            </tr>
+            <tr>
+                <td><strong>Resource</strong></td>
+                <td>The publication this item belongs to. Pick a listed resource if the item belongs to one.</td>
             </tr>
             <tr>
                 <td><strong>Author</strong></td>
@@ -412,18 +434,18 @@
                     the card byline. <strong>Required.</strong></td>
             </tr>
             <tr>
-                <td><strong>Site Name</strong></td>
+                <td><strong>Site / publication name</strong></td>
                 <td><em>Optional.</em> The name of the publication or publisher. Appears in the byline after the author,
                     separated by <strong>|</strong>. For books this may be the publisher.</td>
             </tr>
             <tr>
                 <td><strong>Site URL</strong></td>
-                <td><em>Optional.</em> The website of the publication. When set, <strong>Site Name</strong> becomes a
-                    blue clickable link to this address (opens in a new tab). Leave blank if you only want the name
-                    shown as plain text.</td>
+                <td><em>Optional.</em> The website of the publication. When set, <strong>Site / publication name</strong>
+                    becomes a blue clickable link to this address (opens in a new tab). Leave blank if you only want the
+                    name shown as plain text.</td>
             </tr>
             <tr>
-                <td><strong>Published At</strong></td>
+                <td><strong>Published date</strong></td>
                 <td><em>Optional.</em> Publication or release date shown on the card.</td>
             </tr>
             <tr>
@@ -434,27 +456,21 @@
     </table>
     <p class="center"><img src="imgs/13-collection-item-url-attachment.png"
             alt="External Item URL and Attachment fields in Directus" width="900"></p>
-    <blockquote>
-        <p><span class="emoji">📷</span> <strong>Screenshot may be outdated.</strong> It shows the old "Collection
-            Item" form — the merged "External Item" form looks similar. A new screenshot is a follow-up task.</p>
-    </blockquote>
-    <p>On the website, the byline appears as: <strong>Author | Site Name</strong> (when Site Name is set).</p>
+    <p>On the website, the byline appears as: <strong>Author | Site / publication name</strong> (when that name is
+        set).</p>
     <p class="center"><img src="imgs/10-edit-and-save-collection-item.png" alt="Edit and Save New External Item"
             width="900"></p>
-    <blockquote>
-        <p><span class="emoji">📷</span> <strong>Screenshot may be outdated.</strong> It references the old "Collection
-            Item" form. New screenshots are a human follow-up task.</p>
-    </blockquote>
     <p></p>
     <h3 id="file-attachments"><span class="emoji">📎</span> File Attachments (PDFs and EPUBs)</h3>
-    <p>Instead of linking to an external URL, you can upload a <strong>PDF or EPUB file</strong> (max 10MB) that users
-        can download directly by clicking the External Item card.</p>
+    <p>Instead of linking to an external URL, you can upload a <strong>PDF or EPUB file</strong> (max 25 MB) that users
+        can download directly by clicking the External Item card. Books and Reports can also use a
+        <strong>Book Download URL</strong> when the file is hosted elsewhere.</p>
     <blockquote>
         <p><span class="emoji">⚠️</span> <strong>Important rules for attachments:</strong></p>
         <ul>
-            <li><strong>Books and Reports</strong> may have <strong>either</strong> a URL or a file attachment, and may
-                even have <strong>both</strong>. All other types require a URL and are forbidden from having an
-                attachment.</li>
+            <li><strong>Books and Reports</strong> may have a URL, a file attachment, a Book Download URL, or a URL
+                plus a file. A file attachment and a Book Download URL cannot be set together. All other types require
+                a URL and cannot have an attachment or download link.</li>
             <li><span class="emoji">📚</span> <strong>EPUB files</strong> may only be attached to items of type
                 <strong>Book</strong>.
             </li>
@@ -480,8 +496,8 @@
         <li>A download icon (instead of an external link icon) in the hover tooltip</li>
         <li>Clicking the card downloads the file, rather than opening a URL</li>
     </ul>
-    <h3>The External Item card on the website shows the <strong>byline</strong> as <strong>Author | Site Name</strong>
-        (when Site Name is set).</h3>
+    <h3>The External Item card on the website shows the <strong>byline</strong> as
+        <strong>Author | Site / publication name</strong> (when that name is set).</h3>
     <h3><span class="emoji">🖼️</span> Hero Image Tips</h3>
     <p>To find a suitable hero image, I recommend using <a href="https://www.google.com/advanced_image_search"
             target="_blank">Google Advanced Image Search</a>.</p>
@@ -509,10 +525,9 @@
     <p>Example search results:</p>
     <p class="center"><img src="imgs/12-image-search-results.png" alt="Advanced Image Search Results" width="900"></p>
     <h3 id="saving-collection"><span class="emoji">💾</span> Saving Your Collection</h3>
-    <ol start="4">
-        <li><span class="emoji">💾</span> When you are done editing the Collection, save the Collection by
-            clicking the checkmark button in the top
-            right corner.</li>
+    <ol>
+        <li><span class="emoji">💾</span> When you are done editing the Collection, save it by clicking
+            <strong>Save</strong> in the top right corner.</li>
     </ol>
     <blockquote>
         <p><span class="emoji">🚀</span><strong>Saving the Collection with a status of "Published" will automatically
@@ -520,7 +535,8 @@
         </p>
         <p><span class="emoji">💡</span>If you save the Collection with a
             status of "Draft", the changes will not be published to the website until you update the status to
-            "Published".
+            "Published" and save again. <strong>Preview</strong> is for internal development by the admin only. Do
+            not use it. It will not deploy the website.
         </p>
         <p><span class="emoji">🥲</span>If you wish to unpublish the Collection, you can update the status to
             "Draft" and save the Collection. This will remove the Collection from the website after 3-5
@@ -528,14 +544,20 @@
         </p>
     </blockquote>
     <p class="center"><img src="imgs/5-save-collection.png" alt="Save Collection" width="900"></p>
-    <ol start="5">
-        <li>You may create and edit additional Collections at any time.</li>
-    </ol>
+    <p>You may create and edit additional Collections at any time.</p>
     <h2 id="getting-help"><span class="emoji">💬</span> Getting help</h2>
     <p>Troubleshoot common issues:</p>
     <ul>
         <li>If the Collection does not appear after saving it, confirm that you set <strong>Status</strong> to
-            <strong>"Published"</strong>.
+            <strong>"Published"</strong> and saved again. <strong>Draft</strong> stays hidden.
+            <strong>Preview</strong> is for internal development by the admin only. Do not use it. It will not
+            deploy the website.
+        </li>
+        <li>If Create New fails because the link is already in the database, remove the new item and use
+            <strong>Add Existing</strong>, searching by title or URL.
+        </li>
+        <li>If you can edit only the <strong>Summary</strong> on an item, that item was already in the database. You
+            can edit the main fields on items you created yourself.
         </li>
     </ul>
     <p>Contact us if you run into any issues.</p>
